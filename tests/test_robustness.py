@@ -248,3 +248,15 @@ def test_ci_cross_platform_matrix_and_release_workflow_hardened():
     assert uses_lines
     for ln in uses_lines:
         assert re.search(r"@[0-9a-f]{40}\b", ln), f"Unpinned action in release.yml: {ln}"
+
+    pub_raw = (REPO_ROOT / ".github" / "workflows" / "publish.yml").read_text(encoding="utf-8")
+    pub = yaml.safe_load(pub_raw)
+    assert pub["permissions"] == {}
+    assert pub["jobs"]["verify"]["permissions"] == {"contents": "read", "actions": "read"}
+    assert pub["jobs"]["publish"]["needs"] == "verify"
+    assert pub["jobs"]["publish"]["environment"] == "pypi"
+    assert pub["jobs"]["publish"]["permissions"] == {"id-token": "write"}
+    pub_uses = [ln.strip() for ln in pub_raw.splitlines() if "uses:" in ln]
+    assert pub_uses
+    for ln in pub_uses:
+        assert re.search(r"@[0-9a-f]{40}\b", ln), f"Unpinned action in publish.yml: {ln}"

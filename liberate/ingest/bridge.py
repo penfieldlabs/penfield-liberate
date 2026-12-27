@@ -60,9 +60,8 @@ _ALLOWED_TOP_LEVEL_MEMBERS = frozenset(
 _INSTALL_HINT = (
     "error: optional dependency 'penfield_import' is required for Penfield authentication "
     "and API upload.\n"
-    "  Install from a local clone: pip install -e '.[penfield]'\n"
-    "  Or from GitHub: pip install 'penfield-liberate[penfield] @ "
-    "git+https://github.com/penfieldlabs/penfield-liberate.git@v0.1.0'"
+    "  Install: python -m pip install 'penfield-liberate[penfield]'\n"
+    "  Or from a local clone: pip install -e '.[penfield]'"
 )
 
 
