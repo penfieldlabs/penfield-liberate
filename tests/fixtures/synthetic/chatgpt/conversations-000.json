@@ -1,0 +1,2187 @@
+[
+  {
+    "id": "00000000-0000-4000-8000-000000000000",
+    "conversation_id": "00000000-0000-4000-8000-000000000000",
+    "title": "Synthetic text",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "a0",
+    "default_model_slug": "gpt-4",
+    "is_archived": false,
+    "is_starred": false,
+    "is_do_not_remember": true,
+    "memory_scope": "global",
+    "is_study_mode": false,
+    "conversation_template_id": null,
+    "voice": null,
+    "plugin_ids": null,
+    "moderation_results": [],
+    "mapping": {
+      "r0": {
+        "id": "r0",
+        "message": null,
+        "parent": null,
+        "children": [
+          "u0"
+        ]
+      },
+      "u0": {
+        "id": "u0",
+        "message": {
+          "id": "u0",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "r0",
+        "children": [
+          "a0"
+        ]
+      },
+      "a0": {
+        "id": "a0",
+        "message": {
+          "id": "a0",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4"
+          },
+          "recipient": "all"
+        },
+        "parent": "u0",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "conversation_id": "00000000-0000-4000-8000-000000000001",
+    "title": "Synthetic multimodal_text",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "a1",
+    "default_model_slug": "gpt-4-browsing",
+    "is_archived": false,
+    "is_starred": false,
+    "is_do_not_remember": false,
+    "memory_scope": "global",
+    "is_study_mode": false,
+    "conversation_template_id": null,
+    "voice": null,
+    "plugin_ids": null,
+    "moderation_results": [],
+    "mapping": {
+      "r1": {
+        "id": "r1",
+        "message": null,
+        "parent": null,
+        "children": [
+          "u1"
+        ]
+      },
+      "u1": {
+        "id": "u1",
+        "message": {
+          "id": "u1",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "multimodal_text",
+            "parts": [
+              "Synthetic multimodal text.",
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://fake",
+                "size_bytes": 1,
+                "width": 1,
+                "height": 1,
+                "fovea": 1,
+                "metadata": {}
+              },
+              {
+                "content_type": "audio_asset_pointer",
+                "asset_pointer": "file-service://fake",
+                "size_bytes": 1,
+                "width": 1,
+                "height": 1,
+                "fovea": 1,
+                "metadata": {}
+              },
+              {
+                "content_type": "audio_transcription",
+                "asset_pointer": "file-service://fake",
+                "size_bytes": 1,
+                "width": 1,
+                "height": 1,
+                "fovea": 1,
+                "metadata": {}
+              },
+              {
+                "content_type": "real_time_user_audio_video_asset_pointer",
+                "asset_pointer": "file-service://fake",
+                "size_bytes": 1,
+                "width": 1,
+                "height": 1,
+                "fovea": 1,
+                "metadata": {}
+              }
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "r1",
+        "children": [
+          "a1"
+        ]
+      },
+      "a1": {
+        "id": "a1",
+        "message": {
+          "id": "a1",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4-browsing"
+          },
+          "recipient": "all"
+        },
+        "parent": "u1",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "conversation_id": "00000000-0000-4000-8000-000000000002",
+    "title": "Synthetic thoughts",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "a2",
+    "default_model_slug": "gpt-4-dalle",
+    "is_archived": false,
+    "is_starred": false,
+    "is_do_not_remember": false,
+    "memory_scope": "global",
+    "is_study_mode": false,
+    "conversation_template_id": null,
+    "voice": null,
+    "plugin_ids": null,
+    "moderation_results": [],
+    "mapping": {
+      "r2": {
+        "id": "r2",
+        "message": null,
+        "parent": null,
+        "children": [
+          "u2"
+        ]
+      },
+      "u2": {
+        "id": "u2",
+        "message": {
+          "id": "u2",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "thoughts",
+            "thoughts": [
+              {
+                "summary": "fake",
+                "content": "Synthetic reasoning.",
+                "chunks": [],
+                "finished": true
+              }
+            ],
+            "source_analysis_msg_id": "u2"
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "r2",
+        "children": [
+          "a2"
+        ]
+      },
+      "a2": {
+        "id": "a2",
+        "message": {
+          "id": "a2",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4-dalle"
+          },
+          "recipient": "all"
+        },
+        "parent": "u2",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "conversation_id": "00000000-0000-4000-8000-000000000003",
+    "title": "Synthetic reasoning_recap",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "a3",
+    "default_model_slug": "gpt-4-gizmo",
+    "is_archived": false,
+    "is_starred": false,
+    "is_do_not_remember": false,
+    "memory_scope": "global",
+    "is_study_mode": false,
+    "conversation_template_id": null,
+    "voice": null,
+    "plugin_ids": null,
+    "moderation_results": [],
+    "mapping": {
+      "r3": {
+        "id": "r3",
+        "message": null,
+        "parent": null,
+        "children": [
+          "u3"
+        ]
+      },
+      "u3": {
+        "id": "u3",
+        "message": {
+          "id": "u3",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "reasoning_recap",
+            "content": "Synthetic reasoning recap."
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "r3",
+        "children": [
+          "a3"
+        ]
+      },
+      "a3": {
+        "id": "a3",
+        "message": {
+          "id": "a3",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4-gizmo"
+          },
+          "recipient": "all"
+        },
+        "parent": "u3",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001000",
+    "title": "Synthetic model gpt-4",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma0",
+    "default_model_slug": "gpt-4",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr0": {
+        "id": "mr0",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu0"
+        ]
+      },
+      "mu0": {
+        "id": "mu0",
+        "message": {
+          "id": "mu0",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr0",
+        "children": [
+          "ma0"
+        ]
+      },
+      "ma0": {
+        "id": "ma0",
+        "message": {
+          "id": "ma0",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu0",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001001",
+    "title": "Synthetic model gpt-4-browsing",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma1",
+    "default_model_slug": "gpt-4-browsing",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr1": {
+        "id": "mr1",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu1"
+        ]
+      },
+      "mu1": {
+        "id": "mu1",
+        "message": {
+          "id": "mu1",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr1",
+        "children": [
+          "ma1"
+        ]
+      },
+      "ma1": {
+        "id": "ma1",
+        "message": {
+          "id": "ma1",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4-browsing"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu1",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001002",
+    "title": "Synthetic model gpt-4-dalle",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma2",
+    "default_model_slug": "gpt-4-dalle",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr2": {
+        "id": "mr2",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu2"
+        ]
+      },
+      "mu2": {
+        "id": "mu2",
+        "message": {
+          "id": "mu2",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr2",
+        "children": [
+          "ma2"
+        ]
+      },
+      "ma2": {
+        "id": "ma2",
+        "message": {
+          "id": "ma2",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4-dalle"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu2",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001003",
+    "title": "Synthetic model gpt-4-gizmo",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma3",
+    "default_model_slug": "gpt-4-gizmo",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr3": {
+        "id": "mr3",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu3"
+        ]
+      },
+      "mu3": {
+        "id": "mu3",
+        "message": {
+          "id": "mu3",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr3",
+        "children": [
+          "ma3"
+        ]
+      },
+      "ma3": {
+        "id": "ma3",
+        "message": {
+          "id": "ma3",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4-gizmo"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu3",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001004",
+    "title": "Synthetic model gpt-4-mobile",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma4",
+    "default_model_slug": "gpt-4-mobile",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr4": {
+        "id": "mr4",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu4"
+        ]
+      },
+      "mu4": {
+        "id": "mu4",
+        "message": {
+          "id": "mu4",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr4",
+        "children": [
+          "ma4"
+        ]
+      },
+      "ma4": {
+        "id": "ma4",
+        "message": {
+          "id": "ma4",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4-mobile"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu4",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001005",
+    "title": "Synthetic model gpt-4o",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma5",
+    "default_model_slug": "gpt-4o",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr5": {
+        "id": "mr5",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu5"
+        ]
+      },
+      "mu5": {
+        "id": "mu5",
+        "message": {
+          "id": "mu5",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr5",
+        "children": [
+          "ma5"
+        ]
+      },
+      "ma5": {
+        "id": "ma5",
+        "message": {
+          "id": "ma5",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu5",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001006",
+    "title": "Synthetic model gpt-4o-mini",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma6",
+    "default_model_slug": "gpt-4o-mini",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr6": {
+        "id": "mr6",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu6"
+        ]
+      },
+      "mu6": {
+        "id": "mu6",
+        "message": {
+          "id": "mu6",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr6",
+        "children": [
+          "ma6"
+        ]
+      },
+      "ma6": {
+        "id": "ma6",
+        "message": {
+          "id": "ma6",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o-mini"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu6",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001007",
+    "title": "Synthetic model gpt-5",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma7",
+    "default_model_slug": "gpt-5",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr7": {
+        "id": "mr7",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu7"
+        ]
+      },
+      "mu7": {
+        "id": "mu7",
+        "message": {
+          "id": "mu7",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr7",
+        "children": [
+          "ma7"
+        ]
+      },
+      "ma7": {
+        "id": "ma7",
+        "message": {
+          "id": "ma7",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-5"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu7",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001008",
+    "title": "Synthetic model gpt-5-1",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma8",
+    "default_model_slug": "gpt-5-1",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr8": {
+        "id": "mr8",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu8"
+        ]
+      },
+      "mu8": {
+        "id": "mu8",
+        "message": {
+          "id": "mu8",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr8",
+        "children": [
+          "ma8"
+        ]
+      },
+      "ma8": {
+        "id": "ma8",
+        "message": {
+          "id": "ma8",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-5-1"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu8",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001009",
+    "title": "Synthetic model gpt-5-1-thinking",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma9",
+    "default_model_slug": "gpt-5-1-thinking",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr9": {
+        "id": "mr9",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu9"
+        ]
+      },
+      "mu9": {
+        "id": "mu9",
+        "message": {
+          "id": "mu9",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr9",
+        "children": [
+          "ma9"
+        ]
+      },
+      "ma9": {
+        "id": "ma9",
+        "message": {
+          "id": "ma9",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-5-1-thinking"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu9",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001010",
+    "title": "Synthetic model gpt-5-2",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma10",
+    "default_model_slug": "gpt-5-2",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr10": {
+        "id": "mr10",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu10"
+        ]
+      },
+      "mu10": {
+        "id": "mu10",
+        "message": {
+          "id": "mu10",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr10",
+        "children": [
+          "ma10"
+        ]
+      },
+      "ma10": {
+        "id": "ma10",
+        "message": {
+          "id": "ma10",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-5-2"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu10",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001011",
+    "title": "Synthetic model gpt-5-2-thinking",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma11",
+    "default_model_slug": "gpt-5-2-thinking",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr11": {
+        "id": "mr11",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu11"
+        ]
+      },
+      "mu11": {
+        "id": "mu11",
+        "message": {
+          "id": "mu11",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr11",
+        "children": [
+          "ma11"
+        ]
+      },
+      "ma11": {
+        "id": "ma11",
+        "message": {
+          "id": "ma11",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-5-2-thinking"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu11",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001012",
+    "title": "Synthetic model gpt-5-3",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma12",
+    "default_model_slug": "gpt-5-3",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr12": {
+        "id": "mr12",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu12"
+        ]
+      },
+      "mu12": {
+        "id": "mu12",
+        "message": {
+          "id": "mu12",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr12",
+        "children": [
+          "ma12"
+        ]
+      },
+      "ma12": {
+        "id": "ma12",
+        "message": {
+          "id": "ma12",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-5-3"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu12",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001013",
+    "title": "Synthetic model gpt-5-4-thinking",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma13",
+    "default_model_slug": "gpt-5-4-thinking",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr13": {
+        "id": "mr13",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu13"
+        ]
+      },
+      "mu13": {
+        "id": "mu13",
+        "message": {
+          "id": "mu13",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr13",
+        "children": [
+          "ma13"
+        ]
+      },
+      "ma13": {
+        "id": "ma13",
+        "message": {
+          "id": "ma13",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-5-4-thinking"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu13",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001014",
+    "title": "Synthetic model gpt-5-5",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma14",
+    "default_model_slug": "gpt-5-5",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr14": {
+        "id": "mr14",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu14"
+        ]
+      },
+      "mu14": {
+        "id": "mu14",
+        "message": {
+          "id": "mu14",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr14",
+        "children": [
+          "ma14"
+        ]
+      },
+      "ma14": {
+        "id": "ma14",
+        "message": {
+          "id": "ma14",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-5-5"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu14",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001015",
+    "title": "Synthetic model gpt-5-5-thinking",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma15",
+    "default_model_slug": "gpt-5-5-thinking",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr15": {
+        "id": "mr15",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu15"
+        ]
+      },
+      "mu15": {
+        "id": "mu15",
+        "message": {
+          "id": "mu15",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr15",
+        "children": [
+          "ma15"
+        ]
+      },
+      "ma15": {
+        "id": "ma15",
+        "message": {
+          "id": "ma15",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-5-5-thinking"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu15",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001016",
+    "title": "Synthetic model gpt-5-t-mini",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma16",
+    "default_model_slug": "gpt-5-t-mini",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr16": {
+        "id": "mr16",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu16"
+        ]
+      },
+      "mu16": {
+        "id": "mu16",
+        "message": {
+          "id": "mu16",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr16",
+        "children": [
+          "ma16"
+        ]
+      },
+      "ma16": {
+        "id": "ma16",
+        "message": {
+          "id": "ma16",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-5-t-mini"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu16",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001017",
+    "title": "Synthetic model gpt-5-thinking",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma17",
+    "default_model_slug": "gpt-5-thinking",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr17": {
+        "id": "mr17",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu17"
+        ]
+      },
+      "mu17": {
+        "id": "mu17",
+        "message": {
+          "id": "mu17",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr17",
+        "children": [
+          "ma17"
+        ]
+      },
+      "ma17": {
+        "id": "ma17",
+        "message": {
+          "id": "ma17",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-5-thinking"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu17",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001018",
+    "title": "Synthetic model o1-preview",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma18",
+    "default_model_slug": "o1-preview",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr18": {
+        "id": "mr18",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu18"
+        ]
+      },
+      "mu18": {
+        "id": "mu18",
+        "message": {
+          "id": "mu18",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr18",
+        "children": [
+          "ma18"
+        ]
+      },
+      "ma18": {
+        "id": "ma18",
+        "message": {
+          "id": "ma18",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "o1-preview"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu18",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001019",
+    "title": "Synthetic model research",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma19",
+    "default_model_slug": "research",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr19": {
+        "id": "mr19",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu19"
+        ]
+      },
+      "mu19": {
+        "id": "mu19",
+        "message": {
+          "id": "mu19",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr19",
+        "children": [
+          "ma19"
+        ]
+      },
+      "ma19": {
+        "id": "ma19",
+        "message": {
+          "id": "ma19",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "research"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu19",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001020",
+    "title": "Synthetic model text-davinci-002-render-paid",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma20",
+    "default_model_slug": "text-davinci-002-render-paid",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr20": {
+        "id": "mr20",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu20"
+        ]
+      },
+      "mu20": {
+        "id": "mu20",
+        "message": {
+          "id": "mu20",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr20",
+        "children": [
+          "ma20"
+        ]
+      },
+      "ma20": {
+        "id": "ma20",
+        "message": {
+          "id": "ma20",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "text-davinci-002-render-paid"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu20",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000001021",
+    "title": "Synthetic model text-davinci-002-render-sha",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "ma21",
+    "default_model_slug": "text-davinci-002-render-sha",
+    "is_do_not_remember": false,
+    "mapping": {
+      "mr21": {
+        "id": "mr21",
+        "message": null,
+        "parent": null,
+        "children": [
+          "mu21"
+        ]
+      },
+      "mu21": {
+        "id": "mu21",
+        "message": {
+          "id": "mu21",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "mr21",
+        "children": [
+          "ma21"
+        ]
+      },
+      "ma21": {
+        "id": "ma21",
+        "message": {
+          "id": "ma21",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "text-davinci-002-render-sha"
+          },
+          "recipient": "all"
+        },
+        "parent": "mu21",
+        "children": []
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000002000",
+    "title": "Synthetic attachments",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "aa",
+    "default_model_slug": "gpt-4o",
+    "is_do_not_remember": false,
+    "mapping": {
+      "ar": {
+        "id": "ar",
+        "message": null,
+        "parent": null,
+        "children": [
+          "au"
+        ]
+      },
+      "au": {
+        "id": "au",
+        "message": {
+          "id": "au",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Synthetic message text covering the text content type."
+            ]
+          },
+          "status": "finished_successfully",
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "ar",
+        "children": [
+          "aa"
+        ]
+      },
+      "aa": {
+        "id": "aa",
+        "parent": "au",
+        "children": [],
+        "message": {
+          "id": "aa",
+          "author": {
+            "role": "assistant",
+            "name": null
+          },
+          "create_time": 1700000000.0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "ok"
+            ]
+          },
+          "metadata": {
+            "model_slug": "gpt-4o",
+            "attachments": [
+              {
+                "id": "att1",
+                "name": "doc.pdf",
+                "size": 1,
+                "mime_type": "application/pdf",
+                "file_token_size": 1
+              },
+              {
+                "id": "att2",
+                "name": "scan.pdf",
+                "size": 1,
+                "mimeType": "application/pdf",
+                "fileTokenSize": 1
+              },
+              {
+                "id": "att3",
+                "name": "pasted",
+                "is_big_paste": true
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000002001",
+    "title": "Synthetic model auto",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "m_auto",
+    "default_model_slug": "auto",
+    "is_do_not_remember": false,
+    "mapping": {
+      "m_auto": {
+        "id": "m_auto",
+        "parent": null,
+        "children": [],
+        "message": {
+          "id": "m_auto",
+          "author": {"role": "assistant", "name": null},
+          "create_time": 1700000000.0,
+          "content": {"content_type": "text", "parts": ["ok"]},
+          "weight": 1.0,
+          "recipient": "all",
+          "metadata": {"model_slug": "auto"}
+        }
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000002002",
+    "title": "Synthetic model gpt-4-1-mini",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "m_41m",
+    "default_model_slug": "gpt-4-1-mini",
+    "is_do_not_remember": false,
+    "mapping": {
+      "m_41m": {
+        "id": "m_41m",
+        "parent": null,
+        "children": [],
+        "message": {
+          "id": "m_41m",
+          "author": {"role": "assistant", "name": null},
+          "create_time": 1700000000.0,
+          "content": {"content_type": "text", "parts": ["ok"]},
+          "weight": 1.0,
+          "recipient": "all",
+          "metadata": {"model_slug": "gpt-4-1-mini"}
+        }
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000002003",
+    "title": "Synthetic model gpt-5-6",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "m_56",
+    "default_model_slug": "gpt-5-6",
+    "is_do_not_remember": false,
+    "mapping": {
+      "m_56": {
+        "id": "m_56",
+        "parent": null,
+        "children": [],
+        "message": {
+          "id": "m_56",
+          "author": {"role": "assistant", "name": null},
+          "create_time": 1700000000.0,
+          "content": {"content_type": "text", "parts": ["ok"]},
+          "weight": 1.0,
+          "recipient": "all",
+          "metadata": {"model_slug": "gpt-5-6"}
+        }
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000002004",
+    "title": "Synthetic model gpt-5-mini",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "m_5m",
+    "default_model_slug": "gpt-5-mini",
+    "is_do_not_remember": false,
+    "mapping": {
+      "m_5m": {
+        "id": "m_5m",
+        "parent": null,
+        "children": [],
+        "message": {
+          "id": "m_5m",
+          "author": {"role": "assistant", "name": null},
+          "create_time": 1700000000.0,
+          "content": {"content_type": "text", "parts": ["ok"]},
+          "weight": 1.0,
+          "recipient": "all",
+          "metadata": {"model_slug": "gpt-5-mini"}
+        }
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000002005",
+    "title": "Synthetic model gpt-6",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "m_6",
+    "default_model_slug": "gpt-6",
+    "is_do_not_remember": false,
+    "mapping": {
+      "m_6": {
+        "id": "m_6",
+        "parent": null,
+        "children": [],
+        "message": {
+          "id": "m_6",
+          "author": {"role": "assistant", "name": null},
+          "create_time": 1700000000.0,
+          "content": {"content_type": "text", "parts": ["ok"]},
+          "weight": 1.0,
+          "recipient": "all",
+          "metadata": {"model_slug": "gpt-6"}
+        }
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000002006",
+    "title": "Synthetic model gpt-6-mini",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "m_6m",
+    "default_model_slug": "gpt-6-mini",
+    "is_do_not_remember": false,
+    "mapping": {
+      "m_6m": {
+        "id": "m_6m",
+        "parent": null,
+        "children": [],
+        "message": {
+          "id": "m_6m",
+          "author": {"role": "assistant", "name": null},
+          "create_time": 1700000000.0,
+          "content": {"content_type": "text", "parts": ["ok"]},
+          "weight": 1.0,
+          "recipient": "all",
+          "metadata": {"model_slug": "gpt-6-mini"}
+        }
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000002007",
+    "title": "Synthetic model o3-mini",
+    "create_time": 1700000000.0,
+    "update_time": 1700000100.0,
+    "current_node": "m_o3m",
+    "default_model_slug": "o3-mini",
+    "is_do_not_remember": false,
+    "mapping": {
+      "m_o3m": {
+        "id": "m_o3m",
+        "parent": null,
+        "children": [],
+        "message": {
+          "id": "m_o3m",
+          "author": {"role": "assistant", "name": null},
+          "create_time": 1700000000.0,
+          "content": {"content_type": "text", "parts": ["ok"]},
+          "weight": 1.0,
+          "recipient": "all",
+          "metadata": {"model_slug": "o3-mini"}
+        }
+      }
+    }
+  }
+]

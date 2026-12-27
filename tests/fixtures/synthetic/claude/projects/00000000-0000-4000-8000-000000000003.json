@@ -1,0 +1,22 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000000003",
+  "name": "Synthetic Project",
+  "is_private": true,
+  "is_starter_project": false,
+  "prompt_template": "Be concise.",
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "creator": {
+    "uuid": "00000000-0000-4000-8000-000000000097",
+    "full_name": "Synthetic User"
+  },
+  "description": "synthetic",
+  "docs": [
+    {
+      "uuid": "00000000-0000-4000-8000-000000000004",
+      "filename": "notes.md",
+      "content": "Synthetic project knowledge.",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  ]
+}

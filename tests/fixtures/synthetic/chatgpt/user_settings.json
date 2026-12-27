@@ -1,0 +1,18 @@
+[
+  {
+    "user_id": "user-FAKE",
+    "habitat_object_version": 1,
+    "announcements": {
+      "oai/apps/hasSeenFake": true
+    },
+    "beta_settings": {
+      "fake": true
+    },
+    "settings": {
+      "custom_instructions": {
+        "about_user_message": "Synthetic custom instruction.",
+        "about_model_message": "Be concise."
+      }
+    }
+  }
+]

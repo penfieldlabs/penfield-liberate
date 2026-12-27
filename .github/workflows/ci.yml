@@ -1,0 +1,102 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.11"
+      - run: pip install ruff mypy types-PyYAML
+      - run: ruff check liberate tools tests
+      - run: ruff format --check liberate tools tests
+      - run: mypy liberate tools/schema_skeleton.py
+
+  core-pyyaml-only:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.11"
+      # Install ONLY core package (pyyaml-only; zero httpx, zero ijson)
+      - run: pip install .
+      - run: |
+          python -c "
+          import importlib.util
+          assert importlib.util.find_spec('httpx') is None, 'httpx must not be installed in core-pyyaml-only'
+          assert importlib.util.find_spec('ijson') is None, 'ijson must not be installed in core-pyyaml-only'
+          "
+      - run: |
+          penfield-liberate inspect tests/fixtures/synthetic/claude --json > /dev/null
+          penfield-liberate export tests/fixtures/synthetic/claude -o /tmp/core-e2e-claude --skill
+          test ! -e /tmp/core-e2e-claude/penfield-bundle.zip
+          penfield-liberate verify /tmp/core-e2e-claude/vault --fix --consolidate
+          penfield-liberate bundle /tmp/core-e2e-claude/vault -o /tmp/core-e2e-claude/gold.zip
+          penfield-liberate export tests/fixtures/synthetic/chatgpt -o /tmp/core-e2e-chatgpt
+          test ! -e /tmp/core-e2e-chatgpt/penfield-bundle.zip
+          penfield-liberate verify /tmp/core-e2e-chatgpt/vault --fix --consolidate
+
+  quickstart-smoke:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.11"
+      # Plain README quickstart install (zero extras) on Linux, macOS, and Windows
+      - run: python -m pip install .
+      - run: |
+          python -c "import importlib.util; assert importlib.util.find_spec('httpx') is None; assert importlib.util.find_spec('ijson') is None"
+      - run: penfield-liberate inspect tests/fixtures/synthetic/claude
+      - run: penfield-liberate export tests/fixtures/synthetic/claude -o quickstart-archive
+      - run: penfield-liberate verify quickstart-archive/vault
+
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: ${{ matrix.python-version }}
+      # archive mode is pyyaml-only; CI also installs [large] (ijson) + ingest/extract extras
+      - run: python -m pip install -e ".[test,penfield,extract,large]"
+      # runs parser/triage/vault/ingest/extract tests AND the format baseline suite
+      # (synthetic-covers-baseline, zero-warning round-trip, leak-scan, drift detection)
+      - run: pytest -rs
+
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+      - name: gitleaks (pinned SHA-256)
+        run: |
+          GITLEAKS_VERSION=8.30.1
+          GITLEAKS_SHA256="551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
+          work="$(mktemp -d)"
+          trap 'rm -rf "$work"' EXIT
+          curl -sSfL -o "$work/gitleaks.tar.gz" "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          echo "${GITLEAKS_SHA256}  $work/gitleaks.tar.gz" | sha256sum -c --quiet -
+          tar -xzf "$work/gitleaks.tar.gz" -C "$work" gitleaks
+          "$work/gitleaks" detect --source . --no-banner

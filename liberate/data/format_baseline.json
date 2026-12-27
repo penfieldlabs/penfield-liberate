@@ -1,0 +1,1720 @@
+{
+  "chatgpt": {
+    "artifact_mechanisms": [],
+    "dirs": [],
+    "enums": {
+      "content_type": [
+        "audio_asset_pointer",
+        "audio_transcription",
+        "image_asset_pointer",
+        "multimodal_text",
+        "real_time_user_audio_video_asset_pointer",
+        "reasoning_recap",
+        "text",
+        "thoughts"
+      ],
+      "default_model_slug": [
+        "auto",
+        "gpt-4",
+        "gpt-4-1-mini",
+        "gpt-4-browsing",
+        "gpt-4-dalle",
+        "gpt-4-gizmo",
+        "gpt-4-mobile",
+        "gpt-4o",
+        "gpt-4o-mini",
+        "gpt-5",
+        "gpt-5-1",
+        "gpt-5-1-thinking",
+        "gpt-5-2",
+        "gpt-5-2-thinking",
+        "gpt-5-3",
+        "gpt-5-4-thinking",
+        "gpt-5-5",
+        "gpt-5-5-thinking",
+        "gpt-5-6",
+        "gpt-5-mini",
+        "gpt-5-t-mini",
+        "gpt-5-thinking",
+        "gpt-6",
+        "gpt-6-mini",
+        "o1-preview",
+        "o3-mini",
+        "research",
+        "text-davinci-002-render-paid",
+        "text-davinci-002-render-sha"
+      ],
+      "mimeType": [
+        "application/pdf"
+      ],
+      "mime_type": [
+        "application/msword",
+        "application/pdf",
+        "application/vnd.ms-excel",
+        "application/vnd.ms-outlook",
+        "application/zip",
+        "audio/x-m4a",
+        "image/heic",
+        "image/jpeg",
+        "image/png",
+        "image/svg+xml",
+        "image/webp",
+        "text/csv",
+        "text/html",
+        "text/plain",
+        "video/quicktime"
+      ],
+      "model_slug": [
+        "auto",
+        "gpt-4",
+        "gpt-4-1-mini",
+        "gpt-4-browsing",
+        "gpt-4-dalle",
+        "gpt-4-gizmo",
+        "gpt-4-mobile",
+        "gpt-4o",
+        "gpt-4o-mini",
+        "gpt-5",
+        "gpt-5-1",
+        "gpt-5-1-thinking",
+        "gpt-5-2",
+        "gpt-5-2-thinking",
+        "gpt-5-3",
+        "gpt-5-4-thinking",
+        "gpt-5-5",
+        "gpt-5-5-thinking",
+        "gpt-5-6",
+        "gpt-5-mini",
+        "gpt-5-t-mini",
+        "gpt-5-thinking",
+        "gpt-6",
+        "gpt-6-mini",
+        "o1-preview",
+        "o3-mini",
+        "research",
+        "text-davinci-002-render-paid",
+        "text-davinci-002-render-sha"
+      ],
+      "rating": [
+        "thumbs_down",
+        "thumbs_up"
+      ],
+      "role": [
+        "assistant",
+        "user"
+      ]
+    },
+    "files": [
+      "chat.html",
+      "conversation_asset_file_names.json",
+      "conversations-n.json",
+      "export_manifest.json",
+      "file-id.dat",
+      "file_id.dat",
+      "group_chats.json",
+      "library_files.json",
+      "message_feedback.json",
+      "shared_conversations.json",
+      "user.json",
+      "user_settings.json"
+    ],
+    "has_other_tool_use": false,
+    "paths": {
+      "conversation_asset_file_names.{*}": [
+        "str"
+      ],
+      "conversations[]": [
+        "dict"
+      ],
+      "conversations[].conversation_id": [
+        "str"
+      ],
+      "conversations[].conversation_template_id": [
+        "null",
+        "str"
+      ],
+      "conversations[].create_time": [
+        "float"
+      ],
+      "conversations[].current_node": [
+        "str"
+      ],
+      "conversations[].default_model_slug": [
+        "null",
+        "str"
+      ],
+      "conversations[].id": [
+        "str"
+      ],
+      "conversations[].is_archived": [
+        "bool"
+      ],
+      "conversations[].is_do_not_remember": [
+        "bool",
+        "null"
+      ],
+      "conversations[].is_read_only": [
+        "null"
+      ],
+      "conversations[].is_starred": [
+        "null"
+      ],
+      "conversations[].is_study_mode": [
+        "bool"
+      ],
+      "conversations[].mapping": [
+        "dict"
+      ],
+      "conversations[].mapping.client-created-root": [
+        "dict"
+      ],
+      "conversations[].mapping.client-created-root.id": [
+        "str"
+      ],
+      "conversations[].mapping.client-created-root.message": [
+        "null"
+      ],
+      "conversations[].mapping.client-created-root.parent": [
+        "null"
+      ],
+      "conversations[].mapping.{*}": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message": [
+        "dict",
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.author": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.author.name": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.author.role": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.content.content": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.content_type": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.parts": [
+        "list"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[]": [
+        "dict",
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].asset_pointer": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.asset_pointer": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.content_type": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.expiry_datetime": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.format": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.metadata": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.metadata.end": [
+        "float"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.metadata.end_timestamp": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.metadata.interruptions": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.metadata.original_audio_source": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.metadata.pretokenized_vq": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.metadata.start": [
+        "float"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.metadata.start_timestamp": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.metadata.transcription": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.metadata.word_transcription": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.size_bytes": [
+        "int"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_asset_pointer.tool_audio_direction": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].audio_start_timestamp": [
+        "float"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].content_type": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].decoding_id": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].direction": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].expiry_datetime": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].format": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].fovea": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].frames_asset_pointers": [
+        "list"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].height": [
+        "int"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata": [
+        "dict",
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.asset_pointer_link": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.container_pixel_height": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.container_pixel_width": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.dalle": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.emu_omit_glimpse_image": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.emu_patches_override": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.end": [
+        "float"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.end_timestamp": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.generation": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.gizmo": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.interruptions": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.is_no_auth_placeholder": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.lpe_delta_encoding_channel": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.lpe_keep_patch_ijhw": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.original_audio_source": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.pretokenized_vq": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.sanitized": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.start": [
+        "float"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.start_timestamp": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.transcription": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.watermarked_asset_pointer": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].metadata.word_transcription": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].size_bytes": [
+        "int"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].text": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].tool_audio_direction": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].video_container_asset_pointer": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.content.parts[].width": [
+        "int"
+      ],
+      "conversations[].mapping.{*}.message.content.source_analysis_msg_id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.thoughts": [
+        "list"
+      ],
+      "conversations[].mapping.{*}.message.content.thoughts[]": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.content.thoughts[].chunks": [
+        "list"
+      ],
+      "conversations[].mapping.{*}.message.content.thoughts[].chunks[]": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.thoughts[].content": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.content.thoughts[].finished": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.content.thoughts[].summary": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.create_time": [
+        "float",
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.async_task_original_message_id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.async_task_title": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments": [
+        "list"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[]": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].fileTokenSize": [
+        "int"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].height": [
+        "int"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].is_big_paste": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].library_file_id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].mimeType": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].mime_type": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].name": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].size": [
+        "int"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].skip_content": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].source": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].width": [
+        "int"
+      ],
+      "conversations[].mapping.{*}.message.metadata.attachments[].{*}": [
+        "int"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.0": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.0.edited": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.0.id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.0.preview_language": [
+        "null",
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.0.previewable": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.1": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.1.edited": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.1.id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.1.preview_language": [
+        "null",
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.1.previewable": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.2": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.2.edited": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.2.id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.2.preview_language": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.2.previewable": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.3": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.3.edited": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.3.id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.3.preview_language": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.3.previewable": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.4": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.4.edited": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.4.id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.4.preview_language": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.metadata.code_blocks.4.previewable": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.content_references": [
+        "list"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata": [
+        "list"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[]": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.alt": [
+        "null",
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.attribution": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.category": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.citation_uuid": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.conversation_context_type": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.conversation_title": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.end_idx": [
+        "int"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.index": [
+        "int"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.matched_text": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.memory_id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.prompt_text": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.pub_date": [
+        "float",
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.reason": [
+        "null",
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.refs": [
+        "list"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.retrieval_origin": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.snippet": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.start_idx": [
+        "int"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.title": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.type": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation.url": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].citation_uuid": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].deleted": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].feedback": [
+        "null"
+      ],
+      "conversations[].mapping.{*}.message.metadata.conversation_context_citation_metadata[].retrieval_origin": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.image_results": [
+        "list"
+      ],
+      "conversations[].mapping.{*}.message.metadata.instant_answer_used": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.is_async_task_result_message": [
+        "bool"
+      ],
+      "conversations[].mapping.{*}.message.metadata.message_locale": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.model_slug": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.parent_id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.response_message_id": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.search_result_groups": [
+        "list"
+      ],
+      "conversations[].mapping.{*}.message.metadata.serialization_metadata": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.view_state": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.view_state.widgets": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.view_state.widgets.{*}": [
+        "dict"
+      ],
+      "conversations[].mapping.{*}.message.metadata.view_state.widgets.{*}.__compressed": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.message.metadata.view_state.widgets.{*}.__encoding": [
+        "str"
+      ],
+      "conversations[].mapping.{*}.parent": [
+        "null",
+        "str"
+      ],
+      "conversations[].memory_scope": [
+        "str"
+      ],
+      "conversations[].pinned_time": [
+        "null"
+      ],
+      "conversations[].plugin_ids": [
+        "null"
+      ],
+      "conversations[].title": [
+        "str"
+      ],
+      "conversations[].update_time": [
+        "float"
+      ],
+      "conversations[].voice": [
+        "null",
+        "str"
+      ],
+      "export_manifest.export_files": [
+        "list"
+      ],
+      "export_manifest.export_files[]": [
+        "dict"
+      ],
+      "export_manifest.export_files[].path": [
+        "str"
+      ],
+      "export_manifest.export_files[].size_bytes": [
+        "int"
+      ],
+      "export_manifest.logical_files": [
+        "dict"
+      ],
+      "export_manifest.logical_files.chat.html": [
+        "dict"
+      ],
+      "export_manifest.logical_files.chat.html.files": [
+        "list"
+      ],
+      "export_manifest.logical_files.chat.html.files[]": [
+        "str"
+      ],
+      "export_manifest.logical_files.chat.html.sharded": [
+        "bool"
+      ],
+      "export_manifest.logical_files.conversation_asset_file_names.json": [
+        "dict"
+      ],
+      "export_manifest.logical_files.conversation_asset_file_names.json.files": [
+        "list"
+      ],
+      "export_manifest.logical_files.conversation_asset_file_names.json.files[]": [
+        "str"
+      ],
+      "export_manifest.logical_files.conversation_asset_file_names.json.sharded": [
+        "bool"
+      ],
+      "export_manifest.logical_files.conversations.json": [
+        "dict"
+      ],
+      "export_manifest.logical_files.conversations.json.files": [
+        "list"
+      ],
+      "export_manifest.logical_files.conversations.json.files[]": [
+        "str"
+      ],
+      "export_manifest.logical_files.conversations.json.shard_count": [
+        "int"
+      ],
+      "export_manifest.logical_files.conversations.json.sharded": [
+        "bool"
+      ],
+      "export_manifest.logical_files.group_chats.json": [
+        "dict"
+      ],
+      "export_manifest.logical_files.group_chats.json.files": [
+        "list"
+      ],
+      "export_manifest.logical_files.group_chats.json.files[]": [
+        "str"
+      ],
+      "export_manifest.logical_files.group_chats.json.sharded": [
+        "bool"
+      ],
+      "export_manifest.logical_files.library_files.json": [
+        "dict"
+      ],
+      "export_manifest.logical_files.library_files.json.files": [
+        "list"
+      ],
+      "export_manifest.logical_files.library_files.json.files[]": [
+        "str"
+      ],
+      "export_manifest.logical_files.library_files.json.sharded": [
+        "bool"
+      ],
+      "export_manifest.logical_files.message_feedback.json": [
+        "dict"
+      ],
+      "export_manifest.logical_files.message_feedback.json.files": [
+        "list"
+      ],
+      "export_manifest.logical_files.message_feedback.json.files[]": [
+        "str"
+      ],
+      "export_manifest.logical_files.message_feedback.json.sharded": [
+        "bool"
+      ],
+      "export_manifest.logical_files.shared_conversations.json": [
+        "dict"
+      ],
+      "export_manifest.logical_files.shared_conversations.json.files": [
+        "list"
+      ],
+      "export_manifest.logical_files.shared_conversations.json.files[]": [
+        "str"
+      ],
+      "export_manifest.logical_files.shared_conversations.json.sharded": [
+        "bool"
+      ],
+      "export_manifest.logical_files.user.json": [
+        "dict"
+      ],
+      "export_manifest.logical_files.user.json.files": [
+        "list"
+      ],
+      "export_manifest.logical_files.user.json.files[]": [
+        "str"
+      ],
+      "export_manifest.logical_files.user.json.sharded": [
+        "bool"
+      ],
+      "export_manifest.logical_files.user_settings.json": [
+        "dict"
+      ],
+      "export_manifest.logical_files.user_settings.json.files": [
+        "list"
+      ],
+      "export_manifest.logical_files.user_settings.json.files[]": [
+        "str"
+      ],
+      "export_manifest.logical_files.user_settings.json.sharded": [
+        "bool"
+      ],
+      "export_manifest.logical_files.{*}": [
+        "dict"
+      ],
+      "export_manifest.logical_files.{*}.files": [
+        "list"
+      ],
+      "export_manifest.logical_files.{*}.files[]": [
+        "str"
+      ],
+      "export_manifest.logical_files.{*}.sharded": [
+        "bool"
+      ],
+      "export_manifest.manifest_file": [
+        "str"
+      ],
+      "export_manifest.version": [
+        "int"
+      ],
+      "group_chats.chats": [
+        "list"
+      ],
+      "group_chats.chats[]": [
+        "dict"
+      ],
+      "group_chats.chats[].assistant_name": [
+        "str"
+      ],
+      "group_chats.chats[].created_at": [
+        "str"
+      ],
+      "group_chats.chats[].id": [
+        "str"
+      ],
+      "group_chats.chats[].last_action_at": [
+        "str"
+      ],
+      "group_chats.chats[].last_read_at": [
+        "str"
+      ],
+      "group_chats.chats[].members": [
+        "list"
+      ],
+      "group_chats.chats[].members[]": [
+        "dict"
+      ],
+      "group_chats.chats[].members[].id": [
+        "str"
+      ],
+      "group_chats.chats[].messages": [
+        "list"
+      ],
+      "group_chats.chats[].messages[]": [
+        "dict"
+      ],
+      "group_chats.chats[].messages[].attachments": [
+        "list"
+      ],
+      "group_chats.chats[].messages[].attachments[]": [
+        "dict"
+      ],
+      "group_chats.chats[].messages[].attachments[].desc": [
+        "null"
+      ],
+      "group_chats.chats[].messages[].attachments[].target_id": [
+        "str"
+      ],
+      "group_chats.chats[].messages[].attachments[].title": [
+        "null"
+      ],
+      "group_chats.chats[].messages[].attachments[].type": [
+        "str"
+      ],
+      "group_chats.chats[].messages[].attachments[].url": [
+        "null"
+      ],
+      "group_chats.chats[].messages[].created_at": [
+        "str"
+      ],
+      "group_chats.chats[].messages[].id": [
+        "str"
+      ],
+      "group_chats.chats[].messages[].role": [
+        "str"
+      ],
+      "group_chats.chats[].messages[].text": [
+        "str"
+      ],
+      "group_chats.chats[].messages[].updated_at": [
+        "str"
+      ],
+      "group_chats.chats[].name": [
+        "str"
+      ],
+      "group_chats.chats[].should_auto_respond": [
+        "bool"
+      ],
+      "group_chats.chats[].updated_at": [
+        "str"
+      ],
+      "group_chats.chats[].workspace_id": [
+        "str"
+      ],
+      "library_files[]": [
+        "dict"
+      ],
+      "library_files[].app_id": [
+        "null",
+        "str"
+      ],
+      "library_files[].client_sha256_digest": [
+        "null"
+      ],
+      "library_files[].content_backing_kind": [
+        "null",
+        "str"
+      ],
+      "library_files[].context_scopes": [
+        "list",
+        "null"
+      ],
+      "library_files[].context_scopes[]": [
+        "str"
+      ],
+      "library_files[].context_scopes_v2": [
+        "dict",
+        "null"
+      ],
+      "library_files[].context_scopes_v2.context_scopes": [
+        "list"
+      ],
+      "library_files[].context_scopes_v2.context_scopes[]": [
+        "dict"
+      ],
+      "library_files[].context_scopes_v2.context_scopes[].is_siloed": [
+        "bool"
+      ],
+      "library_files[].context_scopes_v2.context_scopes[].key": [
+        "null"
+      ],
+      "library_files[].context_scopes_v2.context_scopes[].key_scoped_access_claim": [
+        "null"
+      ],
+      "library_files[].context_scopes_v2.context_scopes[].key_timestamp": [
+        "null"
+      ],
+      "library_files[].context_scopes_v2.context_scopes[].scope_namespace": [
+        "str"
+      ],
+      "library_files[].context_scopes_v2.context_scopes[].sub_scope": [
+        "null"
+      ],
+      "library_files[].created_at": [
+        "str"
+      ],
+      "library_files[].current_version_number": [
+        "null"
+      ],
+      "library_files[].deleted_at": [
+        "null"
+      ],
+      "library_files[].deletion_origin": [
+        "null"
+      ],
+      "library_files[].deletion_reason": [
+        "null"
+      ],
+      "library_files[].directory_id": [
+        "null",
+        "str"
+      ],
+      "library_files[].error_msg": [
+        "null"
+      ],
+      "library_files[].etag": [
+        "str"
+      ],
+      "library_files[].expires_at": [
+        "null"
+      ],
+      "library_files[].gizmo_id": [
+        "null"
+      ],
+      "library_files[].hide_from_file_search": [
+        "null"
+      ],
+      "library_files[].id": [
+        "dict"
+      ],
+      "library_files[].id.id": [
+        "str"
+      ],
+      "library_files[].id.partition_key": [
+        "str"
+      ],
+      "library_files[].image_gen_generation_id": [
+        "null"
+      ],
+      "library_files[].initiating_conversation_id": [
+        "null"
+      ],
+      "library_files[].is_project": [
+        "null"
+      ],
+      "library_files[].is_visible": [
+        "bool"
+      ],
+      "library_files[].knowledge_store_id": [
+        "dict",
+        "null"
+      ],
+      "library_files[].knowledge_store_id.id": [
+        "str"
+      ],
+      "library_files[].knowledge_store_id.kind": [
+        "str"
+      ],
+      "library_files[].library_artifact_type": [
+        "null",
+        "str"
+      ],
+      "library_files[].library_file_category": [
+        "str"
+      ],
+      "library_files[].metadata_updated_at": [
+        "null",
+        "str"
+      ],
+      "library_files[].mime_type": [
+        "str"
+      ],
+      "library_files[].normalized_name": [
+        "null",
+        "str"
+      ],
+      "library_files[].object_version": [
+        "int"
+      ],
+      "library_files[].origination_message_id": [
+        "null",
+        "str"
+      ],
+      "library_files[].origination_thread_id": [
+        "null",
+        "str"
+      ],
+      "library_files[].pinned_at": [
+        "null"
+      ],
+      "library_files[].record_creation_time": [
+        "str"
+      ],
+      "library_files[].request_read_version": [
+        "int"
+      ],
+      "library_files[].root_directory_id": [
+        "null",
+        "str"
+      ],
+      "library_files[].sha256_digest": [
+        "null"
+      ],
+      "library_files[].source_version_number": [
+        "null"
+      ],
+      "library_files[].state": [
+        "str"
+      ],
+      "library_files[].thumbnail_sources": [
+        "null"
+      ],
+      "library_files[].trash_original_directory_id": [
+        "null"
+      ],
+      "library_files[].trashed_at": [
+        "null"
+      ],
+      "library_files[].ttl": [
+        "int"
+      ],
+      "library_files[].updated_at": [
+        "str"
+      ],
+      "library_files[].uploading_account_user_id": [
+        "str"
+      ],
+      "library_files[].version_created_at": [
+        "null",
+        "str"
+      ],
+      "library_files[].version_provenance": [
+        "dict",
+        "null"
+      ],
+      "library_files[].version_provenance.action": [
+        "str"
+      ],
+      "library_files[].version_provenance.actor": [
+        "str"
+      ],
+      "library_files[].version_provenance.actor_id": [
+        "str"
+      ],
+      "library_files[].version_provenance.reason": [
+        "null"
+      ],
+      "library_files[].{*}": [
+        "int",
+        "null",
+        "str"
+      ],
+      "message_feedback[]": [
+        "dict"
+      ],
+      "message_feedback[].content": [
+        "str"
+      ],
+      "message_feedback[].conversation_id": [
+        "str"
+      ],
+      "message_feedback[].create_time": [
+        "str"
+      ],
+      "message_feedback[].id": [
+        "str"
+      ],
+      "message_feedback[].rating": [
+        "str"
+      ],
+      "message_feedback[].update_time": [
+        "str"
+      ],
+      "message_feedback[].user_id": [
+        "str"
+      ],
+      "message_feedback[].workspace_id": [
+        "null"
+      ],
+      "shared_conversations[]": [
+        "dict"
+      ],
+      "shared_conversations[].conversation_id": [
+        "str"
+      ],
+      "shared_conversations[].id": [
+        "str"
+      ],
+      "shared_conversations[].is_anonymous": [
+        "bool"
+      ],
+      "shared_conversations[].title": [
+        "str"
+      ],
+      "user.birth_year": [
+        "int"
+      ],
+      "user.chatgpt_plus_user": [
+        "bool"
+      ],
+      "user.email": [
+        "str"
+      ],
+      "user.id": [
+        "str"
+      ],
+      "user.phone_number": [
+        "str"
+      ],
+      "user_settings[]": [
+        "dict"
+      ],
+      "user_settings[].announcements": [
+        "dict"
+      ],
+      "user_settings[].beta_settings": [
+        "dict"
+      ],
+      "user_settings[].habitat_object_version": [
+        "int"
+      ],
+      "user_settings[].settings": [
+        "dict"
+      ],
+      "user_settings[].settings.first_party_project_pins_unmigrated": [
+        "bool"
+      ],
+      "user_settings[].settings.golden_hour": [
+        "bool"
+      ],
+      "user_settings[].settings.last_used_model_config": [
+        "dict"
+      ],
+      "user_settings[].settings.last_used_model_config.juices": [
+        "dict"
+      ],
+      "user_settings[].settings.last_used_model_config.slugs": [
+        "dict"
+      ],
+      "user_settings[].settings.last_used_model_config.slugs.default": [
+        "str"
+      ],
+      "user_settings[].settings.last_used_model_config.slugs.ios_app": [
+        "str"
+      ],
+      "user_settings[].settings.last_used_model_config.slugs.web": [
+        "str"
+      ],
+      "user_settings[].settings.moonshine": [
+        "bool"
+      ],
+      "user_settings[].settings.project_pins_backfilled": [
+        "bool"
+      ],
+      "user_settings[].settings.show_expanded_code_view": [
+        "bool"
+      ],
+      "user_settings[].settings.study_mode_project_pins_unmigrated": [
+        "bool"
+      ],
+      "user_settings[].settings.sunshine": [
+        "bool"
+      ],
+      "user_settings[].settings.training_allowed": [
+        "bool"
+      ],
+      "user_settings[].settings.video_training_allowed": [
+        "bool"
+      ],
+      "user_settings[].settings.voice_training_allowed": [
+        "bool"
+      ],
+      "user_settings[].user_id": [
+        "str"
+      ]
+    },
+    "unrecognized_tool_payload": false
+  },
+  "claude": {
+    "artifact_mechanisms": [
+      "artifact",
+      "artifacts",
+      "create_file",
+      "show_widget",
+      "str_replace"
+    ],
+    "dirs": [
+      "design_chats",
+      "projects"
+    ],
+    "enums": {
+      "file_type": [
+        "txt"
+      ],
+      "role": [
+        "assistant",
+        "user"
+      ],
+      "sender": [
+        "assistant",
+        "human"
+      ],
+      "type": [
+        "document",
+        "flag",
+        "image",
+        "injected_prompt_block",
+        "text",
+        "thinking",
+        "token_budget",
+        "tool_call",
+        "tool_result",
+        "tool_use"
+      ]
+    },
+    "files": [
+      "conversations.json",
+      "memories.json",
+      "users.json",
+      "uuid.json"
+    ],
+    "has_other_tool_use": true,
+    "paths": {
+      "conversations[]": [
+        "dict"
+      ],
+      "conversations[].account": [
+        "dict"
+      ],
+      "conversations[].account.uuid": [
+        "str"
+      ],
+      "conversations[].chat_messages": [
+        "list"
+      ],
+      "conversations[].chat_messages[]": [
+        "dict"
+      ],
+      "conversations[].chat_messages[].attachments": [
+        "list"
+      ],
+      "conversations[].chat_messages[].attachments[]": [
+        "dict"
+      ],
+      "conversations[].chat_messages[].attachments[].extracted_content": [
+        "str"
+      ],
+      "conversations[].chat_messages[].attachments[].{*}": [
+        "int",
+        "str"
+      ],
+      "conversations[].chat_messages[].content": [
+        "list"
+      ],
+      "conversations[].chat_messages[].content[]": [
+        "dict"
+      ],
+      "conversations[].chat_messages[].content[].alternative_display_type": [
+        "null"
+      ],
+      "conversations[].chat_messages[].content[].approval_key": [
+        "null",
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].approval_key_legacy": [
+        "null",
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].approval_options": [
+        "list",
+        "null"
+      ],
+      "conversations[].chat_messages[].content[].citations": [
+        "list"
+      ],
+      "conversations[].chat_messages[].content[].citations_grouping_mode": [
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].content": [
+        "list"
+      ],
+      "conversations[].chat_messages[].content[].context": [
+        "null"
+      ],
+      "conversations[].chat_messages[].content[].cut_off": [
+        "bool"
+      ],
+      "conversations[].chat_messages[].content[].display_content": [
+        "dict",
+        "null"
+      ],
+      "conversations[].chat_messages[].content[].flag": [
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].flags": [
+        "list",
+        "null"
+      ],
+      "conversations[].chat_messages[].content[].flags[]": [
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].helpline": [
+        "dict"
+      ],
+      "conversations[].chat_messages[].content[].helpline.id": [
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].helpline.name": [
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].helpline.phone_number": [
+        "null"
+      ],
+      "conversations[].chat_messages[].content[].helpline.sms_number": [
+        "null"
+      ],
+      "conversations[].chat_messages[].content[].helpline.url": [
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].helpline.web_chat_url": [
+        "null"
+      ],
+      "conversations[].chat_messages[].content[].icon_name": [
+        "null",
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].id": [
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].input": [
+        "dict"
+      ],
+      "conversations[].chat_messages[].content[].integration_icon_url": [
+        "null",
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].integration_name": [
+        "null",
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].is_error": [
+        "bool"
+      ],
+      "conversations[].chat_messages[].content[].is_mcp_app": [
+        "bool",
+        "null"
+      ],
+      "conversations[].chat_messages[].content[].mcp_server_url": [
+        "null",
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].message": [
+        "null",
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].meta": [
+        "dict",
+        "null"
+      ],
+      "conversations[].chat_messages[].content[].name": [
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].remaining": [
+        "null"
+      ],
+      "conversations[].chat_messages[].content[].signature": [
+        "null",
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].start_timestamp": [
+        "null",
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].stop_timestamp": [
+        "null",
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].structured_content": [
+        "dict",
+        "null"
+      ],
+      "conversations[].chat_messages[].content[].summaries": [
+        "list"
+      ],
+      "conversations[].chat_messages[].content[].summaries[]": [
+        "dict"
+      ],
+      "conversations[].chat_messages[].content[].summaries[].summary": [
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].text": [
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].thinking": [
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].tool_use_id": [
+        "str"
+      ],
+      "conversations[].chat_messages[].content[].truncated": [
+        "bool"
+      ],
+      "conversations[].chat_messages[].content[].type": [
+        "str"
+      ],
+      "conversations[].chat_messages[].created_at": [
+        "str"
+      ],
+      "conversations[].chat_messages[].files": [
+        "list"
+      ],
+      "conversations[].chat_messages[].files[]": [
+        "dict"
+      ],
+      "conversations[].chat_messages[].files[].{*}": [
+        "null",
+        "str"
+      ],
+      "conversations[].chat_messages[].parent_message_uuid": [
+        "str"
+      ],
+      "conversations[].chat_messages[].sender": [
+        "str"
+      ],
+      "conversations[].chat_messages[].text": [
+        "str"
+      ],
+      "conversations[].chat_messages[].updated_at": [
+        "str"
+      ],
+      "conversations[].chat_messages[].uuid": [
+        "str"
+      ],
+      "conversations[].created_at": [
+        "str"
+      ],
+      "conversations[].name": [
+        "str"
+      ],
+      "conversations[].summary": [
+        "str"
+      ],
+      "conversations[].updated_at": [
+        "str"
+      ],
+      "conversations[].uuid": [
+        "str"
+      ],
+      "design_chats.created_at": [
+        "str"
+      ],
+      "design_chats.messages": [
+        "list"
+      ],
+      "design_chats.messages[]": [
+        "dict"
+      ],
+      "design_chats.messages[].content": [
+        "dict"
+      ],
+      "design_chats.messages[].content.attachments": [
+        "list"
+      ],
+      "design_chats.messages[].content.attachments[]": [
+        "dict"
+      ],
+      "design_chats.messages[].content.attachments[].content": [
+        "str"
+      ],
+      "design_chats.messages[].content.attachments[].id": [
+        "str"
+      ],
+      "design_chats.messages[].content.attachments[].name": [
+        "str"
+      ],
+      "design_chats.messages[].content.attachments[].type": [
+        "str"
+      ],
+      "design_chats.messages[].content.authorAccountUuid": [
+        "str"
+      ],
+      "design_chats.messages[].content.authorName": [
+        "str"
+      ],
+      "design_chats.messages[].content.content": [
+        "str"
+      ],
+      "design_chats.messages[].content.contentBlocks": [
+        "list"
+      ],
+      "design_chats.messages[].content.contentBlocks[]": [
+        "dict"
+      ],
+      "design_chats.messages[].content.contentBlocks[].text": [
+        "str"
+      ],
+      "design_chats.messages[].content.contentBlocks[].toolCall": [
+        "dict"
+      ],
+      "design_chats.messages[].content.contentBlocks[].type": [
+        "str"
+      ],
+      "design_chats.messages[].content.id": [
+        "str"
+      ],
+      "design_chats.messages[].content.role": [
+        "str"
+      ],
+      "design_chats.messages[].content.timestamp": [
+        "str"
+      ],
+      "design_chats.messages[].content.turnChanges": [
+        "dict"
+      ],
+      "design_chats.messages[].content.turnChanges.created": [
+        "list"
+      ],
+      "design_chats.messages[].content.turnChanges.created[]": [
+        "str"
+      ],
+      "design_chats.messages[].content.turnChanges.deleted": [
+        "list"
+      ],
+      "design_chats.messages[].content.turnChanges.edited": [
+        "list"
+      ],
+      "design_chats.messages[].content.turnChanges.moved": [
+        "list"
+      ],
+      "design_chats.messages[].content.turnInputTokens": [
+        "int"
+      ],
+      "design_chats.messages[].created_at": [
+        "str"
+      ],
+      "design_chats.messages[].role": [
+        "str"
+      ],
+      "design_chats.messages[].uuid": [
+        "str"
+      ],
+      "design_chats.project": [
+        "dict"
+      ],
+      "design_chats.project.name": [
+        "str"
+      ],
+      "design_chats.project.uuid": [
+        "str"
+      ],
+      "design_chats.title": [
+        "str"
+      ],
+      "design_chats.updated_at": [
+        "str"
+      ],
+      "design_chats.uuid": [
+        "str"
+      ],
+      "memories[]": [
+        "dict"
+      ],
+      "memories[].account_uuid": [
+        "str"
+      ],
+      "memories[].conversations_memory": [
+        "str"
+      ],
+      "projects.created_at": [
+        "str"
+      ],
+      "projects.creator": [
+        "dict"
+      ],
+      "projects.creator.full_name": [
+        "str"
+      ],
+      "projects.creator.uuid": [
+        "str"
+      ],
+      "projects.description": [
+        "str"
+      ],
+      "projects.docs": [
+        "list"
+      ],
+      "projects.docs[]": [
+        "dict"
+      ],
+      "projects.docs[].content": [
+        "str"
+      ],
+      "projects.docs[].created_at": [
+        "str"
+      ],
+      "projects.docs[].filename": [
+        "str"
+      ],
+      "projects.docs[].uuid": [
+        "str"
+      ],
+      "projects.is_private": [
+        "bool"
+      ],
+      "projects.is_starter_project": [
+        "bool"
+      ],
+      "projects.name": [
+        "str"
+      ],
+      "projects.prompt_template": [
+        "str"
+      ],
+      "projects.updated_at": [
+        "str"
+      ],
+      "projects.uuid": [
+        "str"
+      ],
+      "users[]": [
+        "dict"
+      ],
+      "users[].email_address": [
+        "str"
+      ],
+      "users[].full_name": [
+        "str"
+      ],
+      "users[].uuid": [
+        "str"
+      ],
+      "users[].verified_phone_number": [
+        "null",
+        "str"
+      ]
+    },
+    "unrecognized_tool_payload": true
+  }
+}

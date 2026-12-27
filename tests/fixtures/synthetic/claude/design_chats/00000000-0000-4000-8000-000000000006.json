@@ -1,0 +1,47 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000000006",
+  "title": "Synthetic design chat",
+  "project": "00000000-0000-4000-8000-000000000003",
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "messages": [
+    {
+      "uuid": "dm1",
+      "role": "user",
+      "parent_message_uuid": null,
+      "content": {
+        "id": "dm1",
+        "role": "user",
+        "content": "design please",
+        "authorName": "User",
+        "authorAccountUuid": "fake",
+        "timestamp": "2026-01-01T00:00:00Z",
+        "turnInputTokens": 1,
+        "contentBlocks": [
+          {
+            "type": "text",
+            "text": "design please"
+          }
+        ]
+      }
+    },
+    {
+      "uuid": "dm2",
+      "role": "assistant",
+      "parent_message_uuid": "dm1",
+      "content": {
+        "id": "dm2",
+        "role": "assistant",
+        "content": "here is a design",
+        "authorName": "Claude",
+        "timestamp": "2026-01-01T00:01:00Z",
+        "contentBlocks": [
+          {
+            "type": "text",
+            "text": "here is a design"
+          }
+        ]
+      }
+    }
+  ]
+}

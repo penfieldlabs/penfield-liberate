@@ -1,0 +1,12 @@
+{
+  "uuid": "00000000-0000-4000-8000-000000000005",
+  "name": "How to use Claude",
+  "is_starter_project": true,
+  "prompt_template": "ignore",
+  "docs": [],
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "creator": {},
+  "description": "",
+  "is_private": false
+}

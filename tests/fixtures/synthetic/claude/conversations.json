@@ -1,0 +1,250 @@
+[
+  {
+    "uuid": "00000000-0000-4000-8000-000000000001",
+    "name": "Synthetic Claude",
+    "summary": "synthetic summary",
+    "created_at": "2026-01-01T10:00:00Z",
+    "updated_at": "2026-01-01T10:05:00Z",
+    "account": {},
+    "chat_messages": [
+      {
+        "uuid": "m1",
+        "sender": "human",
+        "text": "build a file",
+        "parent_message_uuid": null,
+        "created_at": "2026-01-01T10:00:00Z",
+        "updated_at": "2026-01-01T10:00:00Z",
+        "attachments": [
+          {
+            "file_name": "note.txt",
+            "file_size": 1,
+            "file_type": "txt",
+            "extracted_content": "synthetic extracted text"
+          }
+        ],
+        "files": [
+          {
+            "file_uuid": "f1",
+            "file_name": "img.png"
+          }
+        ],
+        "content": [
+          {
+            "type": "text",
+            "text": "build a file",
+            "citations": [],
+            "start_timestamp": "2026-01-01T10:00:00Z",
+            "stop_timestamp": "2026-01-01T10:00:00Z",
+            "flags": []
+          }
+        ]
+      },
+      {
+        "uuid": "m2",
+        "sender": "assistant",
+        "text": "done",
+        "parent_message_uuid": "m1",
+        "created_at": "2026-01-01T10:01:00Z",
+        "updated_at": "2026-01-01T10:01:00Z",
+        "attachments": [],
+        "files": [],
+        "content": [
+          {
+            "start_timestamp": "2026-01-01T00:00:00Z",
+            "stop_timestamp": "2026-01-01T00:00:01Z",
+            "flags": [],
+            "type": "text",
+            "text": "Synthetic assistant text.",
+            "citations": []
+          },
+          {
+            "type": "tool_use",
+            "name": "create_file",
+            "input": {
+              "path": "app.py",
+              "file_text": "print('synthetic')",
+              "description": "x"
+            }
+          },
+          {
+            "type": "tool_use",
+            "name": "str_replace",
+            "input": {
+              "path": "app.py",
+              "old_str": "synthetic",
+              "new_str": "synthetic-v2"
+            }
+          },
+          {
+            "type": "tool_use",
+            "name": "artifacts",
+            "input": {
+              "id": "syn-art-1",
+              "command": "create",
+              "title": "Synthetic classic artifacts",
+              "content": "classic-artifacts-body"
+            }
+          },
+          {
+            "type": "tool_use",
+            "name": "artifact",
+            "input": {
+              "id": "syn-art-2",
+              "command": "create",
+              "title": "Synthetic classic artifact",
+              "content": "classic-artifact-body"
+            }
+          },
+          {
+            "type": "tool_use",
+            "name": "visualize:show_widget",
+            "input": {
+              "title": "Synthetic widget",
+              "loading_messages": [],
+              "widget_code": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+            }
+          },
+          {
+            "type": "tool_use",
+            "name": "web_search",
+            "input": {
+              "query": "synthetic"
+            }
+          },
+          {
+            "type": "tool_use",
+            "name": "some_unknown_tool",
+            "input": {
+              "content": "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY"
+            }
+          },
+          {
+            "type": "tool_result",
+            "name": "web_search",
+            "tool_use_id": "t1",
+            "is_error": false,
+            "content": [],
+            "structured_content": {},
+            "meta": {},
+            "display_content": null
+          },
+          {
+            "start_timestamp": "2026-01-01T00:00:00Z",
+            "stop_timestamp": "2026-01-01T00:00:01Z",
+            "flags": [],
+            "type": "thinking",
+            "thinking": "Synthetic chain of thought.",
+            "summaries": [],
+            "cut_off": false,
+            "truncated": false,
+            "signature": "x",
+            "alternative_display_type": null
+          },
+          {
+            "start_timestamp": "2026-01-01T00:00:00Z",
+            "stop_timestamp": "2026-01-01T00:00:01Z",
+            "flags": [],
+            "type": "token_budget",
+            "remaining": 1000
+          },
+          {
+            "start_timestamp": "2026-01-01T00:00:00Z",
+            "stop_timestamp": "2026-01-01T00:00:01Z",
+            "flags": [],
+            "type": "flag",
+            "flag": "synthetic",
+            "helpline": null
+          },
+          {
+            "type": "document",
+            "title": "synthetic_doc.txt",
+            "media_type": "text/plain"
+          },
+          {
+            "type": "image",
+            "name": "synthetic_img.png",
+            "media_type": "image/png"
+          },
+          {
+            "type": "injected_prompt_block",
+            "text": "synthetic system wrapper"
+          },
+          {
+            "type": "tool_call",
+            "name": "web_search",
+            "input": {
+              "query": "synthetic"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "uuid": "00000000-0000-4000-8000-000000000002",
+    "name": "Synthetic branched",
+    "summary": "",
+    "created_at": "2026-01-02T10:00:00Z",
+    "updated_at": "2026-01-02T10:05:00Z",
+    "account": {},
+    "chat_messages": [
+      {
+        "uuid": "b1",
+        "sender": "human",
+        "text": "hi",
+        "parent_message_uuid": null,
+        "created_at": "2026-01-02T10:00:00Z",
+        "attachments": [],
+        "files": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "hi",
+            "citations": [],
+            "flags": [],
+            "start_timestamp": "x",
+            "stop_timestamp": "x"
+          }
+        ]
+      },
+      {
+        "uuid": "b2a",
+        "sender": "assistant",
+        "text": "old branch",
+        "parent_message_uuid": "b1",
+        "created_at": "2026-01-02T10:01:00Z",
+        "attachments": [],
+        "files": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "old branch",
+            "citations": [],
+            "flags": [],
+            "start_timestamp": "x",
+            "stop_timestamp": "x"
+          }
+        ]
+      },
+      {
+        "uuid": "b2b",
+        "sender": "assistant",
+        "text": "new branch",
+        "parent_message_uuid": "b1",
+        "created_at": "2026-01-02T10:02:00Z",
+        "attachments": [],
+        "files": [],
+        "content": [
+          {
+            "type": "text",
+            "text": "new branch",
+            "citations": [],
+            "flags": [],
+            "start_timestamp": "x",
+            "stop_timestamp": "x"
+          }
+        ]
+      }
+    ]
+  }
+]

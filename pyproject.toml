@@ -1,0 +1,82 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["liberate"]
+
+[project]
+name = "penfield-liberate"
+version = "0.1.0"
+description = "Liberate your Claude and ChatGPT archives into an open local Markdown + YAML Obsidian vault (with optional Penfield bundle/push)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "AGPL-3.0-or-later"
+authors = [{ name = "Penfield" }]
+keywords = [
+    "claude",
+    "chatgpt",
+    "obsidian",
+    "wikilinks",
+    "interoperable",
+    "knowledge-graph",
+    "export",
+    "migration",
+    "penfield",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+# Core zero-LLM commands (inspect, export, verify, consolidate, bundle) require ONLY pyyaml.
+extract = ["httpx>=0.27"]
+penfield = ["penfield_import @ git+https://github.com/penfieldlabs/penfield-import.git@v2.0.1"]
+large = ["ijson>=3.2"]
+all = ["penfield-liberate[extract,penfield,large]"]
+test = ["pytest>=7.4", "pytest-cov>=4.1", "httpx>=0.27"]
+dev = [
+    "penfield-liberate[penfield]",
+    "ruff>=0.5",
+    "mypy>=1.8",
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "httpx>=0.27",
+    "ijson>=3.2",
+]
+
+[project.scripts]
+penfield-liberate = "liberate.cli:main"
+
+[project.urls]
+Repository = "https://github.com/penfieldlabs/penfield-liberate"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+# Pragmatic for a pre-alpha: type-check bodies and catch real type errors without
+# demanding exhaustive annotation of every internal helper. Tighten toward strict
+# as the API stabilizes.
+python_version = "3.10"
+ignore_missing_imports = true
+check_untyped_defs = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+exclude = ['^tools/']
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,22 @@
+[
+  {
+    "conversation_id": "00000000-0000-4000-8000-000000000000",
+    "id": "a0",
+    "rating": "thumbs_up",
+    "content": "{}",
+    "create_time": 1.0,
+    "update_time": 1.0,
+    "user_id": "u",
+    "workspace_id": null
+  },
+  {
+    "conversation_id": "00000000-0000-4000-8000-000000000001",
+    "id": "a1",
+    "rating": "thumbs_down",
+    "content": "{}",
+    "create_time": 1.0,
+    "update_time": 1.0,
+    "user_id": "u",
+    "workspace_id": null
+  }
+]

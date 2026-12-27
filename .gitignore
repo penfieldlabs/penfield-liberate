@@ -1,0 +1,49 @@
+# --- Never commit private export data (defense in depth) ---
+*.zip
+*.dat
+**/conversations.json
+**/conversations-*.json
+**/memories.json
+**/users.json
+**/user.json
+**/user_settings.json
+**/group_chats.json
+**/library_files.json
+**/export_manifest.json
+**/design_chats/
+**/projects/*.json
+# allow sanitized fixtures explicitly
+!tests/fixtures/**
+
+# --- Never commit local liberation outputs ---
+liberated/
+archive/
+workspace/
+distilled/
+local-notes/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# --- Secrets / local ---
+.env
+tokens.json
+.DS_Store
+
+# --- Internal docs: NEVER commit (live in the private working dir) ---
+SPEC.md
+SPEC-ADDENDUM.md
+RECON.md
+CLAUDE.md
+*.internal.md
