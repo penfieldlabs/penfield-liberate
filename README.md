@@ -8,18 +8,33 @@ Turn a Claude or ChatGPT data export into a folder of Markdown notes you can sea
 
 ## Get started
 
-You need Python 3.10+ and Git. Start in a private folder outside any public repository.
+Start in a private folder outside any public repository.
+
+**Homebrew (macOS / Linux):**
 
 ```bash
-git clone https://github.com/penfieldlabs/penfield-liberate.git
+brew install penfieldlabs/tap/penfield-liberate
+```
+
+Homebrew installs the offline core in an isolated environment. If you need optional extras (`[large]`, `[extract]`, `[penfield]`), use `pipx` or a Python virtual environment.
+
+**Python (`pipx` or `pip`, Python 3.10+):**
+
+```bash
+pipx install penfield-liberate
+```
+
+Or in a virtual environment:
+
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install ./penfield-liberate
+python -m pip install penfield-liberate
 ```
 
 On Windows, replace the two environment commands with `py -m venv .venv` and `.\.venv\Scripts\Activate.ps1` in PowerShell.
 
-For large ChatGPT exports, install streaming support before exporting with `python -m pip install './penfield-liberate[large]'`.
+For large ChatGPT exports, install streaming support before exporting with `python -m pip install 'penfield-liberate[large]'` (or `pipx inject penfield-liberate ijson` with `pipx`).
 
 Export parsing is 100% offline. Replace `export.zip` with the path to your export:
 - a folder containing downloaded component `.zip` files (no manual unzipping needed),
@@ -83,8 +98,9 @@ Preparing batches runs offline. Your agent processes them using its configured m
 
 ### Use a model directly
 
+Install extraction support with `python -m pip install 'penfield-liberate[extract]'` (or `pipx inject penfield-liberate httpx` with `pipx`):
+
 ```bash
-python -m pip install './penfield-liberate[extract]'
 penfield-liberate extract export.zip -o distilled --estimate-only
 ```
 
@@ -106,10 +122,9 @@ penfield-liberate bundle archive/vault -o penfield-bundle.zip
 
 The default bundle includes extracted notes, native memories, project notes, and custom instructions. Raw transcripts, standalone artifacts, and project documents stay local. If your vault contains only transcripts, extract notes first or explicitly include raw material with `--include-raw-conversations`.
 
-**Creating a bundle uploads nothing.** Sign in and preview the import with [penfield-import](https://github.com/penfieldlabs/penfield-import).
+**Creating a bundle uploads nothing.** Install [penfield-import](https://github.com/penfieldlabs/penfield-import) with `python -m pip install 'penfield-liberate[penfield]'` (or `pipx inject penfield-liberate penfield-import` with `pipx`), then sign in and preview the import:
 
 ```bash
-python -m pip install './penfield-liberate[penfield]'
 penfield-liberate --login
 penfield-liberate push penfield-bundle.zip --dry-run
 ```

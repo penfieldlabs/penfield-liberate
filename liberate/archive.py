@@ -941,8 +941,8 @@ class Archive:
     def iter_json_array(self, name: str, *, use_ijson: bool = True) -> Iterator[Any]:
         """Stream top-level items from a JSON array (or yield a single top-level dict).
 
-        When ``ijson`` is installed (``pip install -e '.[large]'`` or
-        ``pip install 'penfield-liberate[large] @ git+https://github.com/penfieldlabs/penfield-liberate.git@v0.1.0'``),
+        When ``ijson`` is installed (``pip install 'penfield-liberate[large]'`` or
+        ``pip install -e '.[large]'``),
         streams array items incrementally so 1GB+ conversation shards never reside fully in RAM.
         Gracefully falls back to streaming ``json.load`` when ``ijson`` is unavailable.
         """

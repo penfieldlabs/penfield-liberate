@@ -2206,9 +2206,8 @@ def main(argv: list[str] | None = None) -> int:
         if exc.name == "httpx":
             raise SystemExit(
                 "error: optional dependency 'httpx' is required for automated LLM extraction.\n"
-                "  Install from a local clone: pip install -e '.[extract]'\n"
-                "  Or from GitHub: pip install 'penfield-liberate[extract] @ "
-                "git+https://github.com/penfieldlabs/penfield-liberate.git@v0.1.0'"
+                "  Install: python -m pip install 'penfield-liberate[extract]'\n"
+                "  Or from a local clone: pip install -e '.[extract]'"
             ) from exc
         raise
 
