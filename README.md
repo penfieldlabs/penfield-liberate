@@ -16,7 +16,7 @@ Start in a private folder outside any public repository.
 brew install penfieldlabs/tap/penfield-liberate
 ```
 
-Homebrew installs the offline core in an isolated environment. If you need optional extras (`[large]`, `[extract]`, `[penfield]`), use `pipx` or a Python virtual environment.
+Homebrew installs the offline core and optional Penfield import support (`[penfield]`) in an isolated environment (core export still runs offline). If you need `[large]` or `[extract]`, use `pipx` or a Python virtual environment.
 
 **Python (`pipx` or `pip`, Python 3.10+):**
 
@@ -122,7 +122,7 @@ penfield-liberate bundle archive/vault -o penfield-bundle.zip
 
 The default bundle includes extracted notes, native memories, project notes, and custom instructions. Raw transcripts, standalone artifacts, and project documents stay local. If your vault contains only transcripts, extract notes first or explicitly include raw material with `--include-raw-conversations`.
 
-**Creating a bundle uploads nothing.** Install [penfield-import](https://github.com/penfieldlabs/penfield-import) with `python -m pip install 'penfield-liberate[penfield]'` (or `pipx inject penfield-liberate penfield-import` with `pipx`), then sign in and preview the import:
+**Creating a bundle uploads nothing.** Homebrew installs already include [penfield-import](https://github.com/penfieldlabs/penfield-import). With `pip` or `pipx`, add it via `python -m pip install 'penfield-liberate[penfield]'` or `pipx inject penfield-liberate penfield-import`, then sign in and preview the import:
 
 ```bash
 penfield-liberate --login
